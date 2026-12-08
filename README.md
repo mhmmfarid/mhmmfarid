@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/foto-profil.jpg" alt="Mufarid Adnan" width="160" height="160" />
+
 # Hey, I'm Farid 👋
 
 ### Information Systems Student · Future ERP Consultant
