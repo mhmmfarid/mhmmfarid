@@ -1,182 +1,173 @@
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212257464-4dfaf2df-fd42-4fd2-b5b1-0bdb56d31b65.gif" width="100%" />
+# Hey, I'm Farid 👋
 
-<br>
+### Information Systems Student · Future ERP Consultant
 
-# 👋 Halo, Saya Mufarid Adnan
+I connect business processes with digital solutions, from ERP and data-driven decisions to web applications that make organizations work better.
 
-### 💻 Front End Developer
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Website-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://portofoliofarid.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mufarid-adnan)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/USERNAME_GITHUB_KAMU)
 
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=700&lines=Front+End+Developer;Information+Systems+Student;Learning+Laravel+%26+Filament;UI%2FUX+Enthusiast;Always+Learning+New+Technologies" />
+</div>
 
-<br>
+---
 
-*Membangun antarmuka web yang modern, responsif, dan memberikan pengalaman pengguna yang nyaman.*
+## 👨‍💻 About Me
+
+<pre>
+<code>const farid = {
+  name: "Mufarid Adnan",
+  role: "Information Systems Student",
+  education: "Information Systems @ STT-NF, Bogor",
+  focus: [
+    "ERP & System Integration",
+    "Business Process Analysis",
+    "Data-Driven Decision Making",
+    "Web Development"
+  ],
+  currentlyLearning: "ERP, CRM, SCM, HRM, and IT Governance",
+  openTo: ["Internships", "Collaborations", "Interesting Projects"]
+};
+</code>
+</pre>
+
+I'm an Information Systems student at **Sekolah Tinggi Teknologi Nusa Frontier (STT-NF)**, Bogor, West Java, aiming to become an **ERP Consultant**.
+
+I'm interested in how organizations run: how departments, data, and processes connect into one system, and how technology can turn that into better decisions. I also build web applications, so I can move from analyzing a business process to implementing a working solution.
+
+Beyond the classroom, I'm active in campus organizations including **BEM STT-NF**, where I've been involved in building digital platforms for campus events.
+
+---
+
+## 🎯 What I Care About
+
+| Area | What it means to me |
+|------|---------------------|
+| 🔄 **Business Processes** | Understanding how organizations create value |
+| 🧩 **ERP & Integration** | Bringing departments, data, and processes into one system |
+| 📊 **Data-Driven Decisions** | Turning data into insights for better decisions |
+| 🤝 **People & Impact** | Empowering people and driving meaningful change |
+
+**Modules & topics I study and explore:** `ERP` `SCM` `CRM` `HRM` `DSS` `IT Governance (COBIT)` `Quality Assurance`
+
+---
+
+## ⚡ Tech Stack
+
+### Languages
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=mhmmfarid&label=Profile%20Views&color=0e75b6&style=for-the-badge" />
+  <img src="https://skillicons.dev/icons?i=php,js,html,css,python" />
 </p>
 
-</div>
+### Frameworks & Backend
+
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs" />
+</p>
+
+### Database
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql" />
+</p>
+
+### Business Systems & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Odoo-714B67?style=for-the-badge&logo=odoo&logoColor=white" />
+</p>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ---
 
-# 👨‍💻 Tentang Saya
-Halo! Saya **Mufarid Adnan**, mahasiswa **Sistem Informasi** yang memiliki ketertarikan besar dalam bidang **Front End Web Development** dan pengembangan aplikasi berbasis web.
+## 🚀 Selected Projects
 
-Memiliki pengalaman dibidang pengembangan perangkat lunak dan teknologi informasi yang membentuk kemampuan analisis sistem, analisis data, perancangan design sistem, kerjasama tim, manajemen waktu, pemecahan masalah dan komunikasi.Mampu bekerja secara tim ataupun individu dalam menyelesaikan proyek.Tertarik untuk berkarier di divisi pekerjaan yang berfokus pada teknologi dan sistem informasi
+### 📚 Library Management System
 
----
+A Laravel-based library management system with QR code integration for managing books and library operations.
 
-# 🚀 Featured Projects
-
-## 🏥 Sistem Informasi Rumah Sakit (SIMRS)
-
-Sistem Informasi Rumah Sakit berbasis web untuk membantu digitalisasi pelayanan dan administrasi rumah sakit. Sistem mencakup pengelolaan pasien, dokter, rekam medis, farmasi, jadwal praktik, serta laporan operasional.
-
-**Teknologi:** Laravel • Filament • MySQL • Tailwind CSS
-
-🔗 https://github.com/mhmmfarid/rumahsakit
+`Laravel` `PHP` `MySQL` `QR Integration`
 
 ---
 
-## 📚 Sistem Informasi Perpustakaan Digital
+### 🏛️ Internship Management System: BPS Kota Depok
 
-Sistem Informasi Perpustakaan Digital berbasis web yang dirancang untuk mempermudah pengelolaan buku, anggota, peminjaman, pengembalian, serta administrasi perpustakaan secara digital. Sistem mendukung manajemen pengguna berdasarkan peran, katalog buku, transaksi peminjaman, riwayat aktivitas, dan dashboard modern sehingga pengelolaan perpustakaan menjadi lebih efisien.
+A web-based system for receiving and managing intern applications at BPS Kota Depok, built with Laravel.
 
-**Teknologi:** Laravel • Jetstream • Livewire • Tailwind CSS • MySQL
-
-🔗 https://github.com/mhmmfarid/perpus
+`Laravel` `PHP` `MySQL`
 
 ---
 
-## 🏢 Sistem Manajemen Data PT Telkom
+### 🏆 ASTRO Fest & Competition Platform
 
-Aplikasi berbasis web yang mendukung proses administrasi dan pengelolaan data operasional di lingkungan PT Telkom sehingga proses pencatatan, pencarian, serta monitoring data menjadi lebih efisien.
+A digital platform for a multi-event campus competition, built to support registration and event management across several competitions.
 
-**Teknologi:** PHP Native • MySQL
-
-🔗 https://github.com/mhmmfarid/ptelkm
+`Web Development` `Event Management`
 
 ---
 
-## 📂 Sistem Arsip Digital BRI
+### 🧾 Odoo CRM Analysis
 
-Aplikasi arsip digital untuk membantu penyimpanan, pencarian, dan pengelolaan dokumen secara terstruktur sehingga proses administrasi menjadi lebih cepat dan aman.
+An academic analysis of **Odoo as a CRM tool**: how it supports customer relationship management and sales processes in an organization.
 
-**Teknologi:** PHP • MySQL
-
-🔗 https://github.com/mhmmfarid/bri_arsip
+`Odoo` `CRM` `Business Process Analysis`
 
 ---
 
-## 🚗 Sistem Informasi Car Wash
+### 🏦 IT Governance Case Study: COBIT 2019 & GCG (BRI)
 
-Aplikasi manajemen usaha car wash yang membantu pengelolaan pelanggan, layanan, transaksi, serta laporan operasional sehingga proses bisnis menjadi lebih efektif.
+A group study on Good Corporate Governance and COBIT 2019 objectives, using **Bank Rakyat Indonesia (BRI)** as the case study.
 
-**Teknologi:** PHP • MySQL
-
-🔗 https://github.com/mhmmfarid/carwash
+`COBIT 2019` `IT Governance` `Case Study`
 
 ---
 
-# 💻 Tech Stack
+## 🧩 How I Approach Problems
 
-### 🚀 Backend
+<pre>
+Understand the business process
+        ↓
+Identify the problem & the data involved
+        ↓
+Design the system flow
+        ↓
+Build or configure the solution
+        ↓
+Test & validate with users
+        ↓
+Improve & document
+</pre>
 
-![](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
-![](https://img.shields.io/badge/Filament-F59E0B?style=for-the-badge)
-
-### 🎨 Frontend
-
-![](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![](https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### 🗄️ Database
-
-![](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🛠️ Tools
-
-![](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+I care about more than making a system *work*. I want it to fit the way people actually work, so technology creates real **business impact**.
 
 ---
 
-# 📊 Statistik GitHub
+## 🤝 Let's Connect
 
-<div align="center">
+I'm always interested in learning, collaborating, and working on projects around ERP, business processes, and digital solutions.
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mhmmfarid&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mhmmfarid&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 🔥 GitHub Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=mhmmfarid&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mhmmfarid&theme=tokyo-night&hide_border=true"/>
-
-</div>
-
----
-
-# 🎯 Saat Ini Saya Sedang Mempelajari
-
-- 🌐 Laravel & Filament
-- 🏗️ Clean Architecture
-- 🔗 RESTful API
-- 📊 Enterprise Resource Planning (ERP)
-- 📈 Data Mining
-- 🎯 UI/UX Design
-
----
-
-# 🌐 Hubungi Saya
-
-<p align="left">
-
-<a href="https://www.linkedin.com/in/mufarid-adnan/" target="_blank">
-<img src="https://img.shields.io/badge/LinkedIn-Mufarid%20Adnan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/mufaridadnan/" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-@mufaridadnan-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-<a href="mailto:faridadnan3080@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-faridadnan3080%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
+<p>
+  <a href="https://www.linkedin.com/in/mufarid-adnan">
+    <img src="https://img.shields.io/badge/LinkedIn-Mufarid_Adnan-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://portofoliofarid.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-portofoliofarid-000000?style=flat-square&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="https://github.com/USERNAME_GITHUB_KAMU">
+    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
 <div align="center">
 
-## 🤝 LET'S BE CONNECT
-
-Jika Anda tertarik untuk berdiskusi, berkolaborasi, atau sekadar berbagi pengalaman seputar pengembangan perangkat lunak, jangan ragu untuk menghubungi saya.
-
+### `while (learning) { analyze(); build(); improve(); }`
 
 </div>
